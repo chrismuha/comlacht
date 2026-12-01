@@ -93,9 +93,9 @@ function endMouseDrag(event) {
 <style scoped>
 .project-gallery { padding: clamp(80px, 9vw, 130px) 0; background: #0c2a1d; color: white; overflow: hidden; }
 .gallery-heading { padding: 0 45px; text-align: center; }
-.gallery-heading > p:first-child { margin: 0; color: #b4c8b0; font: 700 12px Avenir, sans-serif; letter-spacing: .25em; }
-.gallery-heading h2 { margin: 8px 0 9px; font: 500 clamp(36px, 6vw, 56px)/1 'Brandon Grot', Avenir, sans-serif; }
-.gallery-heading > p:last-child { margin: 0 0 48px; color: #c7d2c9; font: 500 16px Avenir, sans-serif; }
+.gallery-heading > p:first-child { margin: 0; color: #b4c8b0; font: 700 9pt Avenir, sans-serif; letter-spacing: .25em; }
+.gallery-heading h2 { margin: 8px 0 9px; font: 500 clamp(27pt, 6vw, 56px)/1 'Brandon Grot', Avenir, sans-serif; }
+.gallery-heading > p:last-child { margin: 0 0 48px; color: #c7d2c9; font: 500 12pt Avenir, sans-serif; }
 .gallery-frame { position: relative; }
 .gallery-slider { width: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; touch-action: pan-x pan-y; cursor: grab; outline-offset: -4px; }
 .gallery-slider::-webkit-scrollbar { display: none; }
@@ -107,9 +107,9 @@ function endMouseDrag(event) {
 .photo-slot { min-height: 520px; overflow: hidden; background: #173f2d; }
 .photo-slot img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .slide-copy { padding: 48px 42px; display: flex; flex-direction: column; justify-content: center; background: #173f2d; }
-.slide-copy h3 { margin: 0 0 17px; font: 500 clamp(27px, 4vw, 39px)/1.05 'Brandon Grot', Avenir, sans-serif; }
-.slide-copy > p:last-child { margin: 0; font: 600 18px/1.5 'Josefin Slab', serif; }
-.gallery-arrow { position: absolute; top: 50%; z-index: 3; width: 50px; height: 50px; display: grid; place-items: center; transform: translateY(-50%); border: 1px solid #fff8; border-radius: 50%; background: #0c2a1d; color: white; font-size: 24px; cursor: pointer; touch-action: manipulation; }
+.slide-copy h3 { margin: 0 0 17px; font: 500 clamp(20.25pt, 4vw, 39px)/1.05 'Brandon Grot', Avenir, sans-serif; }
+.slide-copy > p:last-child { margin: 0; font: 600 13.5pt/1.5 'Josefin Slab', serif; }
+.gallery-arrow { position: absolute; top: 50%; z-index: 3; width: 50px; height: 50px; display: grid; place-items: center; transform: translateY(-50%); border: 1px solid #fff8; border-radius: 50%; background: #0c2a1d; color: white; font-size: 18pt; cursor: pointer; touch-action: manipulation; }
 .gallery-arrow:hover { background: #8fa885; color: #0c2a1d; }
 .previous { left: 20px; }
 .next { right: 20px; }

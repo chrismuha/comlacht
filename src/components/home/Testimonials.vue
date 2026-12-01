@@ -82,9 +82,9 @@ function endMouseDrag(event) {
 <style scoped>
 .testimonials { padding: 72px 0 66px; overflow: hidden; background: #eef2ec; color: #282626; }
 .testimonial-heading { padding: 0 45px; text-align: center; }
-.testimonial-heading > p:first-child { margin: 0; color: #2f7135; font-size: 14px; font-weight: 800; letter-spacing: .25em; }
-.testimonial-heading h2 { margin: 8px 0 10px; font: 500 clamp(36px, 6vw, 55px)/1 'Brandon Grot', Avenir, sans-serif; }
-.testimonial-heading > p:last-child { margin: 0 0 38px; font: 600 17px/1.5 'Josefin Slab', serif; }
+.testimonial-heading > p:first-child { margin: 0; color: #2f7135; font-size: 10.5pt; font-weight: 800; letter-spacing: .25em; }
+.testimonial-heading h2 { margin: 8px 0 10px; font: 500 clamp(27pt, 6vw, 55px)/1 'Brandon Grot', Avenir, sans-serif; }
+.testimonial-heading > p:last-child { margin: 0 0 38px; font: 600 12.75pt/1.5 'Josefin Slab', serif; }
 .testimonial-frame { position: relative; }
 .testimonial-slider { width: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; touch-action: pan-x pan-y; cursor: grab; }
 .testimonial-slider::-webkit-scrollbar { display: none; }
@@ -92,12 +92,12 @@ function endMouseDrag(event) {
 .testimonial-slider.dragging * { pointer-events: none; }
 .testimonial-track { display: flex; }
 .testimonial-slide { min-width: 100%; min-height: 340px; padding: 48px max(76px, 15%); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; scroll-snap-align: start; scroll-snap-stop: always; }
-.quote-mark { height: 52px; color: #347c3c; font: 700 76px/1 Georgia, serif; }
-.testimonial-audience { margin: 12px 0 8px; color: #2f7135; font-size: 12px; font-weight: 800; letter-spacing: .18em; }
-.testimonial-slide h3 { margin: 0 0 14px; font: 500 clamp(29px, 5vw, 42px)/1.08 'Brandon Grot', Avenir, sans-serif; }
-.testimonial-slide > p:not(.testimonial-audience) { max-width: 650px; margin: 0 0 24px; font: 700 19px/1.55 'Josefin Slab', serif; }
+.quote-mark { height: 52px; color: #347c3c; font: 700 57pt/1 Georgia, serif; }
+.testimonial-audience { margin: 12px 0 8px; color: #2f7135; font-size: 9pt; font-weight: 800; letter-spacing: .18em; }
+.testimonial-slide h3 { margin: 0 0 14px; font: 500 clamp(21.75pt, 5vw, 42px)/1.08 'Brandon Grot', Avenir, sans-serif; }
+.testimonial-slide > p:not(.testimonial-audience) { max-width: 650px; margin: 0 0 24px; font: 700 14.25pt/1.55 'Josefin Slab', serif; }
 .testimonial-slide a { padding-bottom: 5px; border-bottom: 2px solid #347c3c; color: #255e2b; font-weight: 800; text-decoration: none; }
-.testimonial-arrow { position: absolute; top: 50%; z-index: 3; width: 50px; height: 50px; display: grid; place-items: center; transform: translateY(-50%); border: 2px solid #347c3c; border-radius: 50%; background: #fff; color: #255e2b; font-size: 24px; cursor: pointer; touch-action: manipulation; }
+.testimonial-arrow { position: absolute; top: 50%; z-index: 3; width: 50px; height: 50px; display: grid; place-items: center; transform: translateY(-50%); border: 2px solid #347c3c; border-radius: 50%; background: #fff; color: #255e2b; font-size: 18pt; cursor: pointer; touch-action: manipulation; }
 .testimonial-arrow:hover, .testimonial-arrow:focus-visible { background: #347c3c; color: #fff; }
 .previous { left: 20px; }.next { right: 20px; }
 .testimonial-dots { margin-top: 15px; display: flex; justify-content: center; gap: 12px; }

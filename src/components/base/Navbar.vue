@@ -85,13 +85,13 @@ section {
 }
 
 .logo h1 {
-    font-size: 2rem;
+    font-size: 24pt;
     margin-bottom: 0.75rem;
     margin-top: 1.5rem;
 }
 
 .logo p {
-    font-size: 1rem;
+    font-size: 12pt;
     margin: 0.5rem;
 }
 
